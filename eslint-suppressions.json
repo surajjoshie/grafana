@@ -2737,11 +2737,6 @@
       "count": 3
     }
   },
-  "public/app/features/variables/adhoc/picker/AdHocFilter.tsx": {
-    "@grafana/no-gf-form": {
-      "count": 1
-    }
-  },
   "public/app/features/variables/adhoc/picker/AdHocFilterKey.tsx": {
     "@grafana/no-gf-form": {
       "count": 3
